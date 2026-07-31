@@ -1,16 +1,105 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sriraman3277-coder/sriraman3277-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>SRIRAMAN GURUMANCHI</h1>
+<p><b>Data Engineer · Biomedical Data Scientist</b></p>
 
-Here are some ideas to get you started:
+<img src="https://raw.githubusercontent.com/sriraman3277-coder/sriraman3277-coder/main/assets/profile-network.svg" width="100%" alt="self as a neural network" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <a href="https://www.linkedin.com/in/sri-raman-guru-1888561a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sriraman3277@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/sriraman3277-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=39FF14&height=2&width=900&section=header" />
+</div>
+
+## ABOUT
+
+I'm a Data Engineer and Biomedical Data Scientist with 5+ years across healthcare, academic, and financial domains. I build ELT/ETL pipelines on GCP/BigQuery, and I also come from a clinical research background -- my Master's thesis at Mount Sinai used LSTM models to predict Cytokine Release Syndrome in CAR-T patients hours before it became clinically detectable.
+
+I care about systems that hold up in production, not just notebooks that work once. My proof of work is pipelines, dashboards, and models that shipped.
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=FF00FF&height=2&width=900&section=header" />
+</div>
+
+## FEATURED PROJECTS
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**[ CRS Early Prediction ](https://github.com/sriraman3277-coder/crs-lstm-prediction)**
+`LSTM` `Clinical Time-Series`
+
+Multivariate time-series feature engineering + LSTM pipeline predicting Cytokine Release Syndrome onset 5-14 hours early, on a 29-patient CAR-T cohort.
+
+</td>
+<td width="50%" valign="top">
+
+**[ Pan-Cancer TCGA Coexpression ](https://github.com/sriraman3277-coder/tcga-coexpression)**
+`MEGENA` `Survival Modeling`
+
+Coexpression network analysis with Cox regression survival modeling across TCGA RNA-seq data.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[ Cloud-Native ELT Framework ](https://github.com/sriraman3277-coder/gcp-elt-framework)**
+`GCP` `BigQuery`
+
+Metadata-driven ingestion and transformation pipeline using Cloud Functions, BigQuery, and GCS triggers with automated schema validation and scheduling.
+
+</td>
+<td width="50%" valign="top">
+
+**[ TruthLens / Pramāṇa ](https://github.com/sriraman3277-coder/truthlens)**
+`NestJS` `Gemini API`
+
+AI-powered misinformation detection platform -- GCP, NestJS, Gemini API, Redis.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=00E5FF&height=2&width=900&section=header" />
+</div>
+
+## EXPERIENCE
+
+Data Engineer                          Adtalem Global Education        2025 - Present
+Data Analyst & ML Engineer             Mount Sinai -- Tisch Cancer Inst 2023 - 2024
+Data Analyst                           State Street                    2021 - 2022
+
+- Built a metadata-driven ingestion framework across 4 academic institutions, cutting integration time ~40%
+- Optimized BigQuery pipelines (partitioning/clustering/query tuning), reducing runtime up to 38%
+- Built multimodal clinical pipelines (wearables + biomarkers + EHR) powering a 5-14 hour early-warning LSTM model for CAR-T patients
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=39FF14&height=2&width=900&section=header" />
+</div>
+
+## EDUCATION & CERTIFICATIONS
+
+**M.S., Biomedical Data Science** -- Icahn School of Medicine at Mount Sinai
+
+- Google Cloud Platform -- Applied Experience Certification
+- Deep Learning Specialization -- DeepLearning.AI (Coursera)
+- AWS -- Data Analytics
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=FF00FF&height=2&width=900&section=header" />
+</div>
+
+<div align="center">
+<sub>let's talk data pipelines, clinical ML, or where the two overlap.</sub>
+</div>
