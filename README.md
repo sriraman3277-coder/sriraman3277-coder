@@ -76,7 +76,7 @@ AI-powered misinformation detection platform -- GCP, NestJS, Gemini API, Redis.
 
 ## EXPERIENCE
 
-Data Engineer                          Adtalem Global Education        2025 - Present
+Data Engineer                          CVS Health        2025 - Present
 Data Analyst & ML Engineer             Mount Sinai -- Tisch Cancer Inst 2023 - 2024
 Data Analyst                           State Street                    2021 - 2022
 
