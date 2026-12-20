@@ -21,7 +21,7 @@
 
 ## ABOUT
 
-I'm a Data Engineer and Biomedical Data Scientist with 5+ years across healthcare, academic, and financial domains. I build ELT/ETL pipelines on GCP/BigQuery, and I also come from a clinical research background -- my Master's thesis at Mount Sinai used LSTM models to predict Cytokine Release Syndrome in CAR-T patients hours before it became clinically detectable.
+I'm a Data Engineer and Biomedical Data Scientist with 6+ years across healthcare, academic, and financial domains. I build ELT/ETL pipelines on Snowflake, dbt, Airflow and GCP/BigQuery -- most recently for HEDIS/Star Ratings quality measures and claims data at CVS Health -- and I also come from a clinical research background -- my Master's thesis at Mount Sinai used LSTM models to predict Cytokine Release Syndrome in CAR-T patients hours before it became clinically detectable.
 
 I care about systems that hold up in production, not just notebooks that work once. My proof of work is pipelines, dashboards, and models that shipped.
 
@@ -35,15 +35,15 @@ I care about systems that hold up in production, not just notebooks that work on
 <tr>
 <td width="50%" valign="top">
 
-**[ CRS Early Prediction ](https://github.com/sriraman3277-coder/crs-lstm-prediction)**
+**CRS Early Prediction** <sub>(public-data rebuild coming soon)</sub>
 `LSTM` `Clinical Time-Series`
 
-Multivariate time-series feature engineering + LSTM pipeline predicting Cytokine Release Syndrome onset 5-14 hours early, on a 29-patient CAR-T cohort.
+Multivariate time-series feature engineering + LSTM pipeline predicting Cytokine Release Syndrome onset 5-14 hours early, on a 29-patient CAR-T cohort. Being rebuilt on public ICU data, since the original cohort data is private.
 
 </td>
 <td width="50%" valign="top">
 
-**[ Pan-Cancer TCGA Coexpression ](https://github.com/sriraman3277-coder/tcga-coexpression)**
+**Pan-Cancer TCGA Coexpression** <sub>(coming soon)</sub>
 `MEGENA` `Survival Modeling`
 
 Coexpression network analysis with Cox regression survival modeling across TCGA RNA-seq data.
@@ -53,7 +53,7 @@ Coexpression network analysis with Cox regression survival modeling across TCGA 
 <tr>
 <td width="50%" valign="top">
 
-**[ Cloud-Native ELT Framework ](https://github.com/sriraman3277-coder/gcp-elt-framework)**
+**Cloud-Native ELT Framework** <sub>(coming soon)</sub>
 `GCP` `BigQuery`
 
 Metadata-driven ingestion and transformation pipeline using Cloud Functions, BigQuery, and GCS triggers with automated schema validation and scheduling.
@@ -61,7 +61,7 @@ Metadata-driven ingestion and transformation pipeline using Cloud Functions, Big
 </td>
 <td width="50%" valign="top">
 
-**[ TruthLens / Pramāṇa ](https://github.com/sriraman3277-coder/truthlens)**
+**TruthLens / Pramāṇa** <sub>(coming soon)</sub>
 `NestJS` `Gemini API`
 
 AI-powered misinformation detection platform -- GCP, NestJS, Gemini API, Redis.
@@ -76,9 +76,11 @@ AI-powered misinformation detection platform -- GCP, NestJS, Gemini API, Redis.
 
 ## EXPERIENCE
 
-Data Engineer                          CVS Health        2025 - Present
-Data Analyst & ML Engineer             Mount Sinai -- Tisch Cancer Inst 2023 - 2024
-Data Analyst                           State Street                    2021 - 2022
+| Role | Organization | Years |
+|---|---|---|
+| Senior Data Engineer | CVS Health | 2025 - Present |
+| Data Analyst & ML Engineer | Mount Sinai -- Tisch Cancer Institute | 2022 - 2024 |
+| Data Analyst | State Street | 2020 - 2022 |
 
 - Built a metadata-driven ingestion framework across 4 academic institutions, cutting integration time ~40%
 - Optimized BigQuery pipelines (partitioning/clustering/query tuning), reducing runtime up to 38%
@@ -92,6 +94,11 @@ Data Analyst                           State Street                    2021 - 20
 
 **M.S., Biomedical Data Science** -- Icahn School of Medicine at Mount Sinai
 
+**B.Tech, Bioinformatics (Data Science)** -- KL University
+
+- SnowPro Core and SnowPro Advanced: Data Engineer -- Snowflake
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- CBAP -- Certified Business Analysis Professional
 - Google Cloud Platform -- Applied Experience Certification
 - Deep Learning Specialization -- DeepLearning.AI (Coursera)
 - AWS -- Data Analytics
