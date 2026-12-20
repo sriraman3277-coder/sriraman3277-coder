@@ -35,10 +35,10 @@ I care about systems that hold up in production, not just notebooks that work on
 <tr>
 <td width="50%" valign="top">
 
-**CRS Early Prediction** <sub>(public-data rebuild coming soon)</sub>
-`LSTM` `Clinical Time-Series`
+**[CRS Early Prediction → ICU Early-Warning LSTM](https://github.com/sriraman3277-coder/icu-early-warning-lstm)**
+`LSTM` `PyTorch` `Clinical Time-Series`
 
-Multivariate time-series feature engineering + LSTM pipeline predicting Cytokine Release Syndrome onset 5-14 hours early, on a 29-patient CAR-T cohort. Being rebuilt on public ICU data, since the original cohort data is private.
+Multivariate time-series feature engineering + LSTM pipeline predicting Cytokine Release Syndrome onset 5-14 hours early, on a 29-patient CAR-T cohort. Rebuilt on open PhysioNet ICU data (sepsis early warning), since the original cohort data is private.
 
 </td>
 <td width="50%" valign="top">
