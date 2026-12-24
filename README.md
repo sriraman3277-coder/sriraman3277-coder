@@ -43,14 +43,40 @@ Multivariate time-series feature engineering + LSTM pipeline predicting Cytokine
 </td>
 <td width="50%" valign="top">
 
+**[ICU Causal Inference](https://github.com/sriraman3277-coder/icu-causal-inference)**
+`Python` `R` `Propensity Scores` `Survival`
+
+Does a common ICU procedure raise the risk of death? Matching, weighting and doubly robust estimates on 5,735 patients, programmed independently in Python and R with matching results.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Medicare Claims Quality Pipeline](https://github.com/sriraman3277-coder/medicare-claims-dbt)**
+`dbt` `DuckDB` `SQL` `CI`
+
+6.7 million synthetic CMS claim records turned into tested readmission and Star Ratings-style adherence measures, checked against an independent Python version with 0 differences.
+
+</td>
+<td width="50%" valign="top">
+
+**[Daily Function and Survival, NHANES](https://github.com/sriraman3277-coder/nhanes-function-mortality)**
+`R` `Survey Statistics` `Cox Models`
+
+Survey-weighted study of 11,171 US adults 65+ linked to death records: trouble with self-care goes with about twice the death rate after adjustment.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **Pan-Cancer TCGA Coexpression** <sub>(coming soon)</sub>
 `MEGENA` `Survival Modeling`
 
 Coexpression network analysis with Cox regression survival modeling across TCGA RNA-seq data.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Cloud-Native ELT Framework** <sub>(coming soon)</sub>
@@ -59,6 +85,8 @@ Coexpression network analysis with Cox regression survival modeling across TCGA 
 Metadata-driven ingestion and transformation pipeline using Cloud Functions, BigQuery, and GCS triggers with automated schema validation and scheduling.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **TruthLens / Pramāṇa** <sub>(coming soon)</sub>
